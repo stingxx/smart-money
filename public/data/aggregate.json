@@ -1,9 +1,29 @@
 {
-  "lastUpdated": "2026-12-02T07:10:26.404Z",
+  "lastUpdated": "2026-12-03T11:56:42.696Z",
   "holdings": {},
   "redditTickers": [],
   "redditPosts": [],
   "blogPosts": [
+    {
+      "id": "common-sense-https://awealthofcommonsense.com/?p=73594",
+      "title": "Animal Spirits: The Economy is Booming",
+      "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-the-economy-is-booming/",
+      "publishedAt": "2026-12-02T13:00:52.000Z",
+      "snippet": "On today’s show we discuss the new normal of faster stock market volatility, 23/5 trading, why it’s harder than ever to be a long-term investor, Leopold’s latest Situational Awareness letter, all AI predictions will be w",
+      "author": "Ben Carlson",
+      "handle": "A Wealth of Common Sense",
+      "tag": "Long-term"
+    },
+    {
+      "id": "net-interest-https://www.netinterest.co/p/bye-bye-buffett",
+      "title": "Bye Bye Buffett",
+      "link": "https://www.netinterest.co/p/bye-bye-buffett",
+      "publishedAt": "2026-12-02T11:34:54.000Z",
+      "snippet": "A Recap of Some of My Best Buffett Bits",
+      "author": "Marc Rubinstein",
+      "handle": "Net Interest",
+      "tag": "Financials"
+    },
     {
       "id": "common-sense-https://awealthofcommonsense.com/?p=73581",
       "title": "How to Build Wealth Slowly",
@@ -40,16 +60,6 @@
       "link": "https://awealthofcommonsense.com/2026/11/talk-your-book-from-bonds-to-buffers/",
       "publishedAt": "2026-11-30T13:00:27.000Z",
       "snippet": "On today’s show we speak to Andrew Nelson of Innovator from Goldman Sachs Asset Management about the boom in structured product ETFs, how buffer ETFs were born, why income funds are in such high demand, how financial adv",
-      "author": "Ben Carlson",
-      "handle": "A Wealth of Common Sense",
-      "tag": "Long-term"
-    },
-    {
-      "id": "common-sense-https://awealthofcommonsense.com/?p=73503",
-      "title": "Is It Harder to be a Long-Term Investor Today?",
-      "link": "https://awealthofcommonsense.com/2026/11/is-it-harder-to-be-a-long-term-investor-today/",
-      "publishedAt": "2026-11-29T14:15:01.000Z",
-      "snippet": "The golden age of investing is here. The post Is It Harder to be a Long-Term Investor Today? appeared first on A Wealth of Common Sense. ...",
       "author": "Ben Carlson",
       "handle": "A Wealth of Common Sense",
       "tag": "Long-term"
@@ -110,16 +120,6 @@
       "link": "https://www.netinterest.co/p/a-bankers-guide-to-anthropic",
       "publishedAt": "2026-11-13T18:00:43.000Z",
       "snippet": "Why the IPO is a credit event",
-      "author": "Marc Rubinstein",
-      "handle": "Net Interest",
-      "tag": "Financials"
-    },
-    {
-      "id": "net-interest-https://www.netinterest.co/p/the-insatiable-demand-for-alpha",
-      "title": "The Insatiable Demand for Alpha",
-      "link": "https://www.netinterest.co/p/the-insatiable-demand-for-alpha",
-      "publishedAt": "2026-11-06T17:59:24.000Z",
-      "snippet": "Why a market shakedown could leave the biggest pod shops stronger",
       "author": "Marc Rubinstein",
       "handle": "Net Interest",
       "tag": "Financials"
