@@ -1,9 +1,39 @@
 {
-  "lastUpdated": "2026-12-03T11:56:42.696Z",
+  "lastUpdated": "2026-12-04T18:16:55.482Z",
   "holdings": {},
   "redditTickers": [],
   "redditPosts": [],
   "blogPosts": [
+    {
+      "id": "net-interest-https://www.netinterest.co/p/zero-balance",
+      "title": "Zero Balance",
+      "link": "https://www.netinterest.co/p/zero-balance",
+      "publishedAt": "2026-12-04T17:30:14.000Z",
+      "snippet": "What Happens When a Bank Loses its Ledger",
+      "author": "Marc Rubinstein",
+      "handle": "Net Interest",
+      "tag": "Financials"
+    },
+    {
+      "id": "common-sense-https://awealthofcommonsense.com/?p=73674",
+      "title": "Animal Spirits: Remembering Warren Buffett",
+      "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-remembering-warren-buffett/",
+      "publishedAt": "2026-12-04T13:00:20.000Z",
+      "snippet": "On today&#8217;s show, we discuss: Berkshire Hathaway Shareholder Letters Warren Buffett, the &#8216;Oracle of Omaha,&#8217; Dies at 96 Listen here: Charts: Tweets/BlueSky: In many ways, Berkshire is/was the world’s best",
+      "author": "Ben Carlson",
+      "handle": "A Wealth of Common Sense",
+      "tag": "Long-term"
+    },
+    {
+      "id": "common-sense-https://awealthofcommonsense.com/?p=73638",
+      "title": "Do Retirees Have Too Much Money in the Stock Market?",
+      "link": "https://awealthofcommonsense.com/2026/12/do-retirees-have-too-much-money-in-the-stock-market/",
+      "publishedAt": "2026-12-03T19:28:12.000Z",
+      "snippet": "Why stock market allocations are are all time highs (and why that's here to stay). The post Do Retirees Have Too Much Money in the Stock Market? appeared first on A Wealth of Common Sense. ...",
+      "author": "Ben Carlson",
+      "handle": "A Wealth of Common Sense",
+      "tag": "Long-term"
+    },
     {
       "id": "common-sense-https://awealthofcommonsense.com/?p=73594",
       "title": "Animal Spirits: The Economy is Booming",
@@ -25,16 +55,6 @@
       "tag": "Financials"
     },
     {
-      "id": "common-sense-https://awealthofcommonsense.com/?p=73581",
-      "title": "How to Build Wealth Slowly",
-      "link": "https://awealthofcommonsense.com/2026/12/how-to-build-wealth-slowly/",
-      "publishedAt": "2026-12-01T15:22:58.000Z",
-      "snippet": "The Costco cashier who is a millionaire. The post How to Build Wealth Slowly appeared first on A Wealth of Common Sense. ...",
-      "author": "Ben Carlson",
-      "handle": "A Wealth of Common Sense",
-      "tag": "Long-term"
-    },
-    {
       "id": "doomberg-https://newsletter.doomberg.com/p/race-to-zero",
       "title": "Race to Zero",
       "link": "https://newsletter.doomberg.com/p/race-to-zero",
@@ -53,16 +73,6 @@
       "author": "Nick Maggiulli",
       "handle": "Of Dollars and Data",
       "tag": "Behavioral"
-    },
-    {
-      "id": "common-sense-https://awealthofcommonsense.com/?p=73552",
-      "title": "Talk Your Book: From Bonds to Buffers",
-      "link": "https://awealthofcommonsense.com/2026/11/talk-your-book-from-bonds-to-buffers/",
-      "publishedAt": "2026-11-30T13:00:27.000Z",
-      "snippet": "On today’s show we speak to Andrew Nelson of Innovator from Goldman Sachs Asset Management about the boom in structured product ETFs, how buffer ETFs were born, why income funds are in such high demand, how financial adv",
-      "author": "Ben Carlson",
-      "handle": "A Wealth of Common Sense",
-      "tag": "Long-term"
     },
     {
       "id": "doomberg-https://newsletter.doomberg.com/p/do-not-pass-go",
@@ -113,16 +123,6 @@
       "author": "Nick Maggiulli",
       "handle": "Of Dollars and Data",
       "tag": "Behavioral"
-    },
-    {
-      "id": "net-interest-https://www.netinterest.co/p/a-bankers-guide-to-anthropic",
-      "title": "A Banker’s Guide to Anthropic",
-      "link": "https://www.netinterest.co/p/a-bankers-guide-to-anthropic",
-      "publishedAt": "2026-11-13T18:00:43.000Z",
-      "snippet": "Why the IPO is a credit event",
-      "author": "Marc Rubinstein",
-      "handle": "Net Interest",
-      "tag": "Financials"
     },
     {
       "id": "reformed-broker-https://thereformedbroker.com/?p=89792",
