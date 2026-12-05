@@ -1,9 +1,29 @@
 {
-  "lastUpdated": "2026-12-04T18:16:55.482Z",
+  "lastUpdated": "2026-12-05T18:20:10.711Z",
   "holdings": {},
   "redditTickers": [],
   "redditPosts": [],
   "blogPosts": [
+    {
+      "id": "doomberg-https://newsletter.doomberg.com/p/cold-dish",
+      "title": "Cold Dish",
+      "link": "https://newsletter.doomberg.com/p/cold-dish",
+      "publishedAt": "2026-12-05T10:01:51.000Z",
+      "snippet": "Will Siberia deliver a knockout blow to Europe?",
+      "author": "Doomberg",
+      "handle": "@DoombergT",
+      "tag": "Energy / Macro"
+    },
+    {
+      "id": "common-sense-https://awealthofcommonsense.com/?p=73654",
+      "title": "Are Baby Boomers Recession-Resistant?",
+      "link": "https://awealthofcommonsense.com/2026/12/are-baby-boomers-recession-resistant/",
+      "publishedAt": "2026-12-04T21:30:01.000Z",
+      "snippet": "Making the case for a K-shaped recession. The post Are Baby Boomers Recession-Resistant? appeared first on A Wealth of Common Sense. ...",
+      "author": "Ben Carlson",
+      "handle": "A Wealth of Common Sense",
+      "tag": "Long-term"
+    },
     {
       "id": "net-interest-https://www.netinterest.co/p/zero-balance",
       "title": "Zero Balance",
@@ -30,16 +50,6 @@
       "link": "https://awealthofcommonsense.com/2026/12/do-retirees-have-too-much-money-in-the-stock-market/",
       "publishedAt": "2026-12-03T19:28:12.000Z",
       "snippet": "Why stock market allocations are are all time highs (and why that's here to stay). The post Do Retirees Have Too Much Money in the Stock Market? appeared first on A Wealth of Common Sense. ...",
-      "author": "Ben Carlson",
-      "handle": "A Wealth of Common Sense",
-      "tag": "Long-term"
-    },
-    {
-      "id": "common-sense-https://awealthofcommonsense.com/?p=73594",
-      "title": "Animal Spirits: The Economy is Booming",
-      "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-the-economy-is-booming/",
-      "publishedAt": "2026-12-02T13:00:52.000Z",
-      "snippet": "On today’s show we discuss the new normal of faster stock market volatility, 23/5 trading, why it’s harder than ever to be a long-term investor, Leopold’s latest Situational Awareness letter, all AI predictions will be w",
       "author": "Ben Carlson",
       "handle": "A Wealth of Common Sense",
       "tag": "Long-term"
@@ -93,16 +103,6 @@
       "author": "Nick Maggiulli",
       "handle": "Of Dollars and Data",
       "tag": "Behavioral"
-    },
-    {
-      "id": "doomberg-https://newsletter.doomberg.com/p/everything-is-awesome",
-      "title": "Everything is Awesome",
-      "link": "https://newsletter.doomberg.com/p/everything-is-awesome",
-      "publishedAt": "2026-11-24T10:02:05.000Z",
-      "snippet": "A linked tour of rampaging absurdities.",
-      "author": "Doomberg",
-      "handle": "@DoombergT",
-      "tag": "Energy / Macro"
     },
     {
       "id": "net-interest-https://www.netinterest.co/p/supply-and-demand",
