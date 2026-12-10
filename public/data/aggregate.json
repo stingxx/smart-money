@@ -1,9 +1,39 @@
 {
-  "lastUpdated": "2026-12-08T21:30:53.279Z",
+  "lastUpdated": "2026-12-10T00:17:47.890Z",
   "holdings": {},
   "redditTickers": [],
   "redditPosts": [],
   "blogPosts": [
+    {
+      "id": "common-sense-https://awealthofcommonsense.com/?p=73767",
+      "title": "Animal Spirits: Is Bitcoin Really Dead This Time?",
+      "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-is-bitcoin-really-dead-this-time/",
+      "publishedAt": "2026-12-09T13:00:53.000Z",
+      "snippet": "On today’s show we discuss the AI risk for crypto and the banks, the psychology of owning Bitcoin, why social media brings so much doom, how many Fed hikes the market is pricing in, everyone knows the biggest risks for s",
+      "author": "Ben Carlson",
+      "handle": "A Wealth of Common Sense",
+      "tag": "Long-term"
+    },
+    {
+      "id": "doomberg-https://newsletter.doomberg.com/p/bipartisan-abundance",
+      "title": "Bipartisan Abundance",
+      "link": "https://newsletter.doomberg.com/p/bipartisan-abundance",
+      "publishedAt": "2026-12-09T10:01:59.000Z",
+      "snippet": "&#8220;Same team, different jerseys&#8221; and the future of US hydrocarbon production.",
+      "author": "Doomberg",
+      "handle": "@DoombergT",
+      "tag": "Energy / Macro"
+    },
+    {
+      "id": "common-sense-https://awealthofcommonsense.com/?p=73751",
+      "title": "Markets Are Having a Pop Culture Moment",
+      "link": "https://awealthofcommonsense.com/2026/12/markets-are-having-a-pop-culture-moment/",
+      "publishedAt": "2026-12-08T21:00:47.000Z",
+      "snippet": "Markets in everything, everywhere. The post Markets Are Having a Pop Culture Moment appeared first on A Wealth of Common Sense. ...",
+      "author": "Ben Carlson",
+      "handle": "A Wealth of Common Sense",
+      "tag": "Long-term"
+    },
     {
       "id": "dollars-data-https://ofdollarsanddata.com/?p=35418",
       "title": "What it Took to Be Warren Buffett",
@@ -35,16 +65,6 @@
       "tag": "Energy / Macro"
     },
     {
-      "id": "common-sense-https://awealthofcommonsense.com/?p=73654",
-      "title": "Are Baby Boomers Recession-Resistant?",
-      "link": "https://awealthofcommonsense.com/2026/12/are-baby-boomers-recession-resistant/",
-      "publishedAt": "2026-12-04T21:30:01.000Z",
-      "snippet": "Making the case for a K-shaped recession. The post Are Baby Boomers Recession-Resistant? appeared first on A Wealth of Common Sense. ...",
-      "author": "Ben Carlson",
-      "handle": "A Wealth of Common Sense",
-      "tag": "Long-term"
-    },
-    {
       "id": "net-interest-https://www.netinterest.co/p/zero-balance",
       "title": "Zero Balance",
       "link": "https://www.netinterest.co/p/zero-balance",
@@ -53,16 +73,6 @@
       "author": "Marc Rubinstein",
       "handle": "Net Interest",
       "tag": "Financials"
-    },
-    {
-      "id": "common-sense-https://awealthofcommonsense.com/?p=73674",
-      "title": "Animal Spirits: Remembering Warren Buffett",
-      "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-remembering-warren-buffett/",
-      "publishedAt": "2026-12-04T13:00:20.000Z",
-      "snippet": "On today&#8217;s show, we discuss: Berkshire Hathaway Shareholder Letters Warren Buffett, the &#8216;Oracle of Omaha,&#8217; Dies at 96 Listen here: Charts: Tweets/BlueSky: In many ways, Berkshire is/was the world’s best",
-      "author": "Ben Carlson",
-      "handle": "A Wealth of Common Sense",
-      "tag": "Long-term"
     },
     {
       "id": "net-interest-https://www.netinterest.co/p/bye-bye-buffett",
@@ -93,16 +103,6 @@
       "author": "Nick Maggiulli",
       "handle": "Of Dollars and Data",
       "tag": "Behavioral"
-    },
-    {
-      "id": "doomberg-https://newsletter.doomberg.com/p/do-not-pass-go",
-      "title": "Do Not Pass Go",
-      "link": "https://newsletter.doomberg.com/p/do-not-pass-go",
-      "publishedAt": "2026-11-27T17:14:06.000Z",
-      "snippet": "Is the Jensen Huang scandal a cover for monopolizing recursive self-improvement?",
-      "author": "Doomberg",
-      "handle": "@DoombergT",
-      "tag": "Energy / Macro"
     },
     {
       "id": "dollars-data-https://ofdollarsanddata.com/?p=34780",
