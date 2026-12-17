@@ -1,15 +1,25 @@
 {
-  "lastUpdated": "2026-12-16T19:35:26.007Z",
+  "lastUpdated": "2026-12-17T15:58:47.605Z",
   "holdings": {},
   "redditTickers": [],
   "redditPosts": [],
   "blogPosts": [
     {
+      "id": "doomberg-https://newsletter.doomberg.com/p/collateral-damage",
+      "title": "Collateral Damage",
+      "link": "https://newsletter.doomberg.com/p/collateral-damage",
+      "publishedAt": "2026-12-17T10:02:09.000Z",
+      "snippet": "Qatar really needs the war in Iran to end.",
+      "author": "Doomberg",
+      "handle": "@DoombergT",
+      "tag": "Energy / Macro"
+    },
+    {
       "id": "common-sense-https://awealthofcommonsense.com/?p=73922",
       "title": "Animal Spirits: The Fed Just Might Crash the Stock Market",
       "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-the-fed-just-might-crash-the-stock-market/",
       "publishedAt": "2026-12-16T13:00:24.000Z",
-      "snippet": "Today&#8217;s Animal Spirits is brought to you by Nuveen and Fidelity Trader Plus: This episode is sponsored by Nuveen. Visit https://nuveeniq.com/ to explore advisor-focused education and CE opportunities. This episode ",
+      "snippet": "On today’s show we discuss the market narratives for 2027, the Fed is a risk to the stock market, what will stop consumer &#038; data center spending, how 2027 could be a wonderful buying opportunity, an inverted yield c",
       "author": "Ben Carlson",
       "handle": "A Wealth of Common Sense",
       "tag": "Long-term"
@@ -83,16 +93,6 @@
       "author": "Nick Maggiulli",
       "handle": "Of Dollars and Data",
       "tag": "Behavioral"
-    },
-    {
-      "id": "doomberg-https://newsletter.doomberg.com/p/cold-dish",
-      "title": "Cold Dish",
-      "link": "https://newsletter.doomberg.com/p/cold-dish",
-      "publishedAt": "2026-12-05T10:01:51.000Z",
-      "snippet": "Will Siberia deliver a knockout blow to Europe?",
-      "author": "Doomberg",
-      "handle": "@DoombergT",
-      "tag": "Energy / Macro"
     },
     {
       "id": "net-interest-https://www.netinterest.co/p/zero-balance",
