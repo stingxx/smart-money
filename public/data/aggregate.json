@@ -1,9 +1,29 @@
 {
-  "lastUpdated": "2026-12-19T15:07:18.343Z",
+  "lastUpdated": "2026-12-20T15:23:47.817Z",
   "holdings": {},
   "redditTickers": [],
   "redditPosts": [],
   "blogPosts": [
+    {
+      "id": "doomberg-https://newsletter.doomberg.com/p/pencils-down",
+      "title": "Pencils Down",
+      "link": "https://newsletter.doomberg.com/p/pencils-down",
+      "publishedAt": "2026-12-20T10:01:03.000Z",
+      "snippet": "The arrival of superintelligence and its impact on the hydrocarbon industry.",
+      "author": "Doomberg",
+      "handle": "@DoombergT",
+      "tag": "Energy / Macro"
+    },
+    {
+      "id": "net-interest-https://www.netinterest.co/p/2027-some-things-that-could-happen",
+      "title": "2027: Some Things That Could Happen",
+      "link": "https://www.netinterest.co/p/2027-some-things-that-could-happen",
+      "publishedAt": "2026-12-19T17:19:05.000Z",
+      "snippet": "Ten Surprises for the Year Ahead",
+      "author": "Marc Rubinstein",
+      "handle": "Net Interest",
+      "tag": "Financials"
+    },
     {
       "id": "common-sense-https://awealthofcommonsense.com/?p=73984",
       "title": "Is Sports Gambling Ruining the Financial Lives of the Younger Generation?",
@@ -75,16 +95,6 @@
       "tag": "Energy / Macro"
     },
     {
-      "id": "doomberg-https://newsletter.doomberg.com/p/bipartisan-abundance",
-      "title": "Bipartisan Abundance",
-      "link": "https://newsletter.doomberg.com/p/bipartisan-abundance",
-      "publishedAt": "2026-12-09T10:01:59.000Z",
-      "snippet": "&#8220;Same team, different jerseys&#8221; and the future of US hydrocarbon production.",
-      "author": "Doomberg",
-      "handle": "@DoombergT",
-      "tag": "Energy / Macro"
-    },
-    {
       "id": "dollars-data-https://ofdollarsanddata.com/?p=35418",
       "title": "What it Took to Be Warren Buffett",
       "link": "https://ofdollarsanddata.com/what-it-took-to-be-warren-buffett/",
@@ -100,16 +110,6 @@
       "link": "https://www.netinterest.co/p/zero-balance",
       "publishedAt": "2026-12-04T17:30:14.000Z",
       "snippet": "What Happens When a Bank Loses its Ledger",
-      "author": "Marc Rubinstein",
-      "handle": "Net Interest",
-      "tag": "Financials"
-    },
-    {
-      "id": "net-interest-https://www.netinterest.co/p/bye-bye-buffett",
-      "title": "Bye Bye Buffett",
-      "link": "https://www.netinterest.co/p/bye-bye-buffett",
-      "publishedAt": "2026-12-02T11:34:54.000Z",
-      "snippet": "A Recap of Some of My Best Buffett Bits",
       "author": "Marc Rubinstein",
       "handle": "Net Interest",
       "tag": "Financials"
