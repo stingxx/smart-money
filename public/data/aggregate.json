@@ -1,9 +1,19 @@
 {
-  "lastUpdated": "2026-12-26T15:49:54.500Z",
+  "lastUpdated": "2026-12-27T16:30:03.192Z",
   "holdings": {},
   "redditTickers": [],
   "redditPosts": [],
   "blogPosts": [
+    {
+      "id": "doomberg-https://newsletter.doomberg.com/p/egress-flywheel",
+      "title": "Egress Flywheel",
+      "link": "https://newsletter.doomberg.com/p/egress-flywheel",
+      "publishedAt": "2026-12-27T11:12:08.000Z",
+      "snippet": "Pro Tier: December 2026 Doom Zoom",
+      "author": "Doomberg",
+      "handle": "@DoombergT",
+      "tag": "Energy / Macro"
+    },
     {
       "id": "net-interest-https://www.netinterest.co/p/net-interest-2026-year-in-review",
       "title": "Net Interest 2026 Year in Review",
@@ -83,16 +93,6 @@
       "author": "Marc Rubinstein",
       "handle": "Net Interest",
       "tag": "Financials"
-    },
-    {
-      "id": "doomberg-https://newsletter.doomberg.com/p/collateral-damage",
-      "title": "Collateral Damage",
-      "link": "https://newsletter.doomberg.com/p/collateral-damage",
-      "publishedAt": "2026-12-17T10:02:09.000Z",
-      "snippet": "Qatar really needs the war in Iran to end.",
-      "author": "Doomberg",
-      "handle": "@DoombergT",
-      "tag": "Energy / Macro"
     },
     {
       "id": "dollars-data-https://ofdollarsanddata.com/?p=31852",
