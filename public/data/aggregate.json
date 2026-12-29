@@ -1,9 +1,29 @@
 {
-  "lastUpdated": "2026-12-28T20:16:07.009Z",
+  "lastUpdated": "2026-12-29T17:29:07.388Z",
   "holdings": {},
   "redditTickers": [],
   "redditPosts": [],
   "blogPosts": [
+    {
+      "id": "dollars-data-https://ofdollarsanddata.com/?p=32513",
+      "title": "The End of an Era",
+      "link": "https://ofdollarsanddata.com/the-end-of-an-era/",
+      "publishedAt": "2026-12-29T12:45:10.000Z",
+      "snippet": "As of today, I've officially been blogging weekly at OfDollarsAndData.com for 10 years! As a result, I wanted to take you through my journey here over the last decade. I'll cover the good, the bad, and why this is the en",
+      "author": "Nick Maggiulli",
+      "handle": "Of Dollars and Data",
+      "tag": "Behavioral"
+    },
+    {
+      "id": "doomberg-https://newsletter.doomberg.com/p/piece-en-prise",
+      "title": "Piece En Prise",
+      "link": "https://newsletter.doomberg.com/p/piece-en-prise",
+      "publishedAt": "2026-12-29T10:01:58.000Z",
+      "snippet": "Exxon appears to be making a significant move in Guyana.",
+      "author": "Doomberg",
+      "handle": "@DoombergT",
+      "tag": "Energy / Macro"
+    },
     {
       "id": "common-sense-https://awealthofcommonsense.com/?p=74147",
       "title": "Talk Your Book: The Asset Allocation Playbook for 2027",
@@ -75,16 +95,6 @@
       "tag": "Behavioral"
     },
     {
-      "id": "doomberg-https://newsletter.doomberg.com/p/pencils-down",
-      "title": "Pencils Down",
-      "link": "https://newsletter.doomberg.com/p/pencils-down",
-      "publishedAt": "2026-12-20T10:01:03.000Z",
-      "snippet": "The arrival of superintelligence and its impact on the hydrocarbon industry.",
-      "author": "Doomberg",
-      "handle": "@DoombergT",
-      "tag": "Energy / Macro"
-    },
-    {
       "id": "net-interest-https://www.netinterest.co/p/2027-some-things-that-could-happen",
       "title": "2027: Some Things That Could Happen",
       "link": "https://www.netinterest.co/p/2027-some-things-that-could-happen",
@@ -113,16 +123,6 @@
       "author": "Marc Rubinstein",
       "handle": "Net Interest",
       "tag": "Financials"
-    },
-    {
-      "id": "dollars-data-https://ofdollarsanddata.com/?p=35418",
-      "title": "What it Took to Be Warren Buffett",
-      "link": "https://ofdollarsanddata.com/what-it-took-to-be-warren-buffett/",
-      "publishedAt": "2026-12-08T12:45:08.000Z",
-      "snippet": "Warren Buffett died last week at the age of 96. In the aftermath of his passing I was left wondering, \"What do I say about Buffett that hasn't already been said?\" Of course, I could tell you how he compounded money at 19",
-      "author": "Nick Maggiulli",
-      "handle": "Of Dollars and Data",
-      "tag": "Behavioral"
     },
     {
       "id": "reformed-broker-https://thereformedbroker.com/?p=89792",
